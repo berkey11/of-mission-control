@@ -1,0 +1,313 @@
+{
+ "members": 101,
+ "goal": {
+  "from": 100,
+  "next": {
+   "at": 200,
+   "label": "Second new emote. Members vote again"
+  },
+  "all": [
+   {
+    "at": 100,
+    "label": "New emote unlocks. Members vote on it"
+   },
+   {
+    "at": 200,
+    "label": "Second new emote. Members vote again"
+   },
+   {
+    "at": 300,
+    "label": "Third emote + a bonus After Hours"
+   }
+  ]
+ },
+ "train": {
+  "week": "2026-W50",
+  "gifts": 5,
+  "stops": [
+   {
+    "at": 10,
+    "label": "An off-limits question"
+   },
+   {
+    "at": 25,
+    "label": "An untold story from a big game"
+   },
+   {
+    "at": 50,
+    "label": "Chat picks a hand, Matt breaks it down"
+   },
+   {
+    "at": 100,
+    "label": "Bonus members-only episode"
+   }
+  ],
+  "reached": 0,
+  "next": {
+   "at": 10,
+   "label": "An off-limits question"
+  },
+  "top": [
+   {
+    "name": "@ASG-nm4cz",
+    "n": 2
+   },
+   {
+    "name": "@HammondEgger",
+    "n": 1
+   },
+   {
+    "name": "@SatxPoker",
+    "n": 1
+   }
+  ]
+ },
+ "join_url": "https://www.youtube.com/channel/UCfTYOriUd_yOkUUgoDZX71w/join",
+ "test": false,
+ "recent": [
+  {
+   "kind": "join",
+   "name": "@stilesmwhite6625",
+   "at": "2026-12-07T19:53:33.594198+00:00"
+  },
+  {
+   "kind": "join",
+   "name": "@HamadiSassi-l8h",
+   "at": "2026-12-08T13:30:36.301822+00:00"
+  },
+  {
+   "kind": "join",
+   "name": "@ronniekwok2001",
+   "at": "2026-12-08T15:21:33.627167+00:00"
+  },
+  {
+   "kind": "join",
+   "name": "@raymondrumsey1097",
+   "at": "2026-12-08T16:29:01.148363+00:00"
+  },
+  {
+   "kind": "join",
+   "name": "@SatxPoker",
+   "at": "2026-12-08T18:20:40.357787+00:00"
+  },
+  {
+   "kind": "join",
+   "name": "@chadhunter4447",
+   "at": "2026-12-08T18:52:05.185382+00:00"
+  },
+  {
+   "kind": "join",
+   "name": "@Tweak24",
+   "at": "2026-12-09T18:32:00.642235+00:00"
+  },
+  {
+   "kind": "gift",
+   "name": "@SatxPoker",
+   "n": 1,
+   "at": "2026-12-10T18:34:44.23178+00:00"
+  }
+ ],
+ "shout": [
+  {
+   "id": "test-1794349820-1",
+   "kind": "superchat",
+   "name": "Test Viewer",
+   "at": "2026-11-10T22:30:20Z",
+   "amount": "$20.00",
+   "tier": 5,
+   "msg": "Test Super Chat from the pipeline. Ignore me!",
+   "test": true
+  },
+  {
+   "id": "test-1794349820-2",
+   "kind": "supersticker",
+   "name": "Test Viewer",
+   "at": "2026-11-10T22:30:20Z",
+   "amount": "$5.00",
+   "tier": 3,
+   "sticker": "Test sticker",
+   "test": true
+  },
+  {
+   "id": "test-1794349820-3",
+   "kind": "gifted",
+   "name": "Test Gifter",
+   "at": "2026-11-10T22:30:20Z",
+   "n": 5,
+   "test": true
+  },
+  {
+   "id": "test-1794350156-1",
+   "kind": "superchat",
+   "name": "Test Viewer",
+   "at": "2026-11-10T22:35:56Z",
+   "amount": "$20.00",
+   "tier": 5,
+   "msg": "Test Super Chat from the pipeline. Ignore me!",
+   "test": true
+  },
+  {
+   "id": "test-1794350156-2",
+   "kind": "supersticker",
+   "name": "Test Viewer",
+   "at": "2026-11-10T22:35:56Z",
+   "amount": "$5.00",
+   "tier": 3,
+   "sticker": "Test sticker",
+   "test": true
+  },
+  {
+   "id": "test-1794350156-3",
+   "kind": "gifted",
+   "name": "Test Gifter",
+   "at": "2026-11-10T22:35:56Z",
+   "n": 5,
+   "test": true
+  },
+  {
+   "id": "test-1794350252-1",
+   "kind": "superchat",
+   "name": "Test Viewer",
+   "at": "2026-11-10T22:37:32Z",
+   "amount": "$20.00",
+   "tier": 5,
+   "msg": "Test Super Chat from the pipeline. Ignore me!",
+   "test": true
+  },
+  {
+   "id": "test-1794350252-2",
+   "kind": "supersticker",
+   "name": "Test Viewer",
+   "at": "2026-11-10T22:37:32Z",
+   "amount": "$5.00",
+   "tier": 3,
+   "sticker": "Test sticker",
+   "test": true
+  },
+  {
+   "id": "test-1794350252-3",
+   "kind": "gifted",
+   "name": "Test Gifter",
+   "at": "2026-11-10T22:37:32Z",
+   "n": 5,
+   "test": true
+  },
+  {
+   "id": "LCC.EhwKGkNPbU4xOFhiZ0pnREZXeW1fd1FkVnJzZE93",
+   "kind": "superchat",
+   "name": "@leehjones",
+   "at": "2026-11-11T20:06:05.484442+00:00",
+   "amount": "$2.00",
+   "msg": "omg Berkey just said \"Moore's Law\" 🥰",
+   "tier": 2
+  },
+  {
+   "id": "LCC.EhwKGkNQcURqOUtJbjVnREZTT21fd1FkTGpBV25n",
+   "kind": "superchat",
+   "name": "@BetStack",
+   "at": "2026-11-23T21:47:35.530387+00:00",
+   "amount": "$2.00",
+   "msg": "sam's mic is broken",
+   "tier": 2
+  },
+  {
+   "id": "LCC.EhwKGkNKU1lqN21YcEpnREZVWEhQd1FkRWU4c3RB",
+   "kind": "superchat",
+   "name": "@JERSEYJOE-JJ",
+   "at": "2026-11-25T22:37:12.721248+00:00",
+   "amount": "$9.99",
+   "msg": "Happy Thanksgiving Fam !",
+   "tier": 4
+  },
+  {
+   "id": "LCC.EhwKGkNPMlluZDZhcEpnREZRXzdjZ2tkdFNBNkVn",
+   "kind": "superchat",
+   "name": "@JERSEYJOE-JJ",
+   "at": "2026-11-25T22:51:55.648991+00:00",
+   "amount": "$9.99",
+   "msg": "Kiss my Ass",
+   "tier": 4
+  },
+  {
+   "id": "LCC.EhwKGkNPS0c1NUNLczVnREZTX0x3Z1FkVUdZMm53",
+   "kind": "superchat",
+   "name": "@leehjones",
+   "at": "2026-12-01T20:47:37.88046+00:00",
+   "amount": "$5.00",
+   "msg": "I keep trying to find the giant flaw with this idea, but I can't find it 🤷. Make it so, Savage.",
+   "tier": 3
+  },
+  {
+   "id": "LCC.EhwKGkNPVHZ3WktOczVnREZaMFh6QVFkdlRzaUVn",
+   "kind": "superchat",
+   "name": "@leehjones",
+   "at": "2026-12-01T21:01:06.574193+00:00",
+   "amount": "$5.00",
+   "msg": "Next time I'm in Vegas I'll come on the show and tell you about the advice I gave Jeff Yellowsub Williams when he won the EPT Monte Carlo.",
+   "tier": 3
+  },
+  {
+   "id": "LCC.EhwKGkNLN0c4cTJJdUpnREZiTE5GZ2tkR1dNTkZR",
+   "kind": "superchat",
+   "name": "@BetStack",
+   "at": "2026-12-03T20:22:54.695008+00:00",
+   "amount": "$2.00",
+   "msg": "Scandal trophy needs to be a golden J and 4",
+   "tier": 2
+  },
+  {
+   "id": "LCC.EhwKGkNQUGx4dGoxeHBnREZVTEJ3Z1FkSVZnZU1R",
+   "kind": "superchat",
+   "name": "@chadhunter4447",
+   "at": "2026-12-09T18:09:46.310372+00:00",
+   "amount": "$2.00",
+   "msg": "Gun to head... Guapo is right. Team Guap....",
+   "tier": 2
+  },
+  {
+   "id": "LCC.EhwKGkNJVEF3ZWoyeHBnREZZZ0sxZ0FkTkNzS3dn",
+   "kind": "superchat",
+   "name": "@HammondEgger",
+   "at": "2026-12-09T18:14:32.19478+00:00",
+   "amount": "$1.99",
+   "msg": "Buyin was $9,600 + $600",
+   "tier": 2
+  },
+  {
+   "id": "LCC.EhwKGkNOU184b3ozeHBnREZSUVQxZ0FkYjdndEdn",
+   "kind": "superchat",
+   "name": "@HammondEgger",
+   "at": "2026-12-09T18:15:38.731629+00:00",
+   "amount": "$1.99",
+   "msg": "Buyin was $9,500 + $500",
+   "tier": 2
+  },
+  {
+   "id": "LCC.EhwKGkNJVFkyT3I0eHBnREZXNDQxZ0FkR05BejNR",
+   "kind": "superchat",
+   "name": "@HammondEgger",
+   "at": "2026-12-09T18:23:27.709363+00:00",
+   "amount": "$4.99",
+   "msg": "They’ve done events with a guaranteed total prize pool along with events guaranteeing a set gtd first place prize",
+   "tier": 3
+  },
+  {
+   "id": "LCC.EhwKGkNJdmd3UGI2eHBnREZZd0kxZ0FkUGtzVmRR",
+   "kind": "superchat",
+   "name": "@ASG-nm4cz",
+   "at": "2026-12-09T18:33:27.733226+00:00",
+   "amount": "$10.00",
+   "msg": "2 years ago the super main was a 25+1 50M GTD. They took an additional 3 percent out of the prize pool (50M bc buy ins was 49.5) so the real prize pool was 48.5 where the players paid 51.4M",
+   "tier": 4
+  },
+  {
+   "id": "LCC.EhwKGkNQdi1oSnk5eVpnREZlS0M1UWNkSGhvTGx3",
+   "kind": "gifted",
+   "name": "@SatxPoker",
+   "at": "2026-12-10T18:34:44.23178+00:00",
+   "n": 1
+  }
+ ],
+ "live": false,
+ "updatedAt": "2026-12-10T11:54:27-08:00"
+}
