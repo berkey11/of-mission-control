@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>$ACR Market Watch</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  /* OBS browser source 1920x1080 (full screen graphic). ?demo=1 adds a fake tick every 3 s. ?feed=URL overrides data.
+     task_acr_ticker 2026-12-16: public offers to buy/sell ACR balances per $1, scraped from X / 2+2 / Reddit. */
+  :root { --bg:#07090c; --panel:#0d1117; --grid:rgba(255,255,255,.06); --ink:#e8edf2; --dim:#7d8896; --red:#ff3b3b; --green:#19d27c; --amber:#ffb020; }
+  html,body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; width:1920px; height:1080px; overflow:hidden; }
+  .top { position:absolute; left:60px; right:60px; top:40px; display:flex; align-items:flex-end; justify-content:space-between; }
+  .sym { font-family:Anton,Impact,sans-serif; font-size:96px; letter-spacing:.02em; line-height:.9; }
+  .sym small { display:block; font-family:Inter; font-weight:700; font-size:24px; color:var(--dim); letter-spacing:.12em; text-transform:uppercase; margin-top:12px; }
+  .live { display:inline-flex; align-items:center; gap:10px; font:700 22px Inter; color:var(--red); letter-spacing:.15em; margin-left:22px; vertical-align:middle; }
+  .live i { width:14px; height:14px; border-radius:50%; background:var(--red); animation:blink 1.2s infinite; }
+  @keyframes blink { 50% { opacity:.25 } }
+  .px { text-align:right; }
+  .px .last { font-family:'JetBrains Mono',monospace; font-weight:700; font-size:150px; line-height:.9; }
+  .px .chg { font-family:'JetBrains Mono',monospace; font-size:40px; font-weight:700; margin-top:8px; }
+  .px .lbl { font-size:22px; color:var(--dim); margin-top:6px; }
+  .down { color:var(--red) } .up { color:var(--green) }
+  .chart { position:absolute; left:60px; right:60px; top:270px; height:560px; background:var(--panel); border-radius:10px; border:1px solid rgba(255,255,255,.07); }
+  svg { width:100%; height:100%; display:block; }
+  .tape { position:absolute; left:0; right:0; bottom:110px; height:74px; background:#11161d; border-top:3px solid var(--red); overflow:hidden; white-space:nowrap; }
+  .tape .run { display:inline-block; padding-left:100%; animation:scroll 60s linear infinite; font:700 30px 'JetBrains Mono',monospace; line-height:74px; }
+  .tape span { margin-right:70px; } .tape b { color:var(--amber); font-weight:700; }
+  @keyframes scroll { to { transform:translateX(-100%) } }
+  .foot { position:absolute; left:60px; right:60px; bottom:40px; display:flex; justify-content:space-between; font-size:24px; color:var(--dim); }
+  .foot strong { color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="sym">$ACR <span class="live"><i></i>LIVE</span><small>What $1 of ACR balance is going for</small></div>
+  <div class="px"><div class="last" id="last">--</div><div class="chg" id="chg"></div><div class="lbl" id="lbl"></div></div>
+</div>
+<div class="chart"><svg id="svg" viewBox="0 0 1800 560" preserveAspectRatio="none"></svg></div>
+<div class="tape"><div class="run" id="tape"></div></div>
+<div class="foot"><div><strong>Public offers</strong> to buy or sell ACR balances posted on X, 2+2 and Reddit. Not verified trades.</div><div id="upd"></div></div>
+<script>
+const q = new URLSearchParams(location.search);
+const FEED = q.get("feed") || "https://raw.githubusercontent.com/berkey11/of-mission-control/acr-ticker/acr-ticker.json";
+const TOKEN = q.get("token");
+const W = 1800, H = 560, PADL = 110, PADR = 60, PADT = 40, PADB = 60;
+let data = null;
+
+function fmt(p) { return "$" + p.toFixed(2); }
+function day(t) { const d = new Date(t); return d.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "America/Los_Angeles" }); }
+
+function draw() {
+  if (!data || !data.quotes || !data.quotes.length) return;
+  const qs = data.quotes.slice().sort((a, b) => new Date(a.t) - new Date(b.t));
+  const t0 = new Date(qs[0].t).getTime(), t1 = Math.max(new Date(qs[qs.length - 1].t).getTime(), t0 + 3600e3);
+  const lo = 0.0, hi = 1.0;
+  const X = t => PADL + (W - PADL - PADR) * (new Date(t).getTime() - t0) / (t1 - t0);
+  const Y = p => PADT + (H - PADT - PADB) * (hi - p) / (hi - lo);
+  let s = "";
+  for (let p = 0; p <= 1.0001; p += 0.1) {
+    s += `<line x1="${PADL}" x2="${W - PADR}" y1="${Y(p)}" y2="${Y(p)}" stroke="rgba(255,255,255,.06)"/>`;
+    s += `<text x="${PADL - 18}" y="${Y(p) + 9}" fill="#7d8896" font-family="JetBrains Mono" font-size="26" text-anchor="end">${p.toFixed(1)}</text>`;
+  }
+  s += `<line x1="${PADL}" x2="${W - PADR}" y1="${Y(1)}" y2="${Y(1)}" stroke="#19d27c" stroke-dasharray="10 10" stroke-width="2"/>`;
+  s += `<text x="${W - PADR}" y="${Y(1) - 12}" fill="#19d27c" font-family="Inter" font-weight="700" font-size="22" text-anchor="end">FACE VALUE $1.00</text>`;
+  const days = [...new Set(qs.map(x => day(x.t)))];
+  days.forEach(d => { const f = qs.find(x => day(x.t) === d); s += `<text x="${X(f.t)}" y="${H - 18}" fill="#7d8896" font-family="Inter" font-size="24" text-anchor="middle">${d}</text>`; });
+  // step line through the offers, red fill under it
+  let path = `M${X(qs[0].t)},${Y(qs[0].price)}`;
+  qs.slice(1).forEach(x => { path += ` L${X(x.t)},${Y(x.price)}`; });
+  const area = path + ` L${X(qs[qs.length - 1].t)},${Y(0)} L${X(qs[0].t)},${Y(0)} Z`;
+  s += `<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".35"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></linearGradient></defs>`;
+  s += `<path d="${area}" fill="url(#g)"/><path d="${path}" fill="none" stroke="#ff3b3b" stroke-width="6" stroke-linejoin="round"/>`;
+  qs.forEach((x, i) => {
+    const last = i === qs.length - 1;
+    s += `<circle cx="${X(x.t)}" cy="${Y(x.price)}" r="${last ? 14 : 9}" fill="${x.side === "buy" ? "#ffb020" : "#ff3b3b"}" stroke="#07090c" stroke-width="3"${last ? ' class="pulse"' : ""}/>`;
+    s += `<text x="${Math.max(X(x.t), PADL + 40)}" y="${Y(x.price) - 24}" fill="#e8edf2" font-family="JetBrains Mono" font-weight="700" font-size="26" text-anchor="middle">${x.price.toFixed(2)}</text>`;
+  });
+  document.getElementById("svg").innerHTML = s;
+  const first = qs[0].price, last = qs[qs.length - 1];
+  const pct = (last.price - first) / first * 100;
+  document.getElementById("last").textContent = fmt(last.price);
+  document.getElementById("last").className = "last " + (pct < 0 ? "down" : "up");
+  const c = document.getElementById("chg");
+  const hiq = qs.reduce((m, x) => x.price > m.price ? x : m, qs[0]);
+  c.textContent = `▼ ${Math.round((1 - last.price) * 100)}% below face value · high ${hiq.price.toFixed(2)} on ${day(hiq.t)}`;
+  c.className = "chg down";
+  document.getElementById("lbl").textContent = `Latest: ${last.who} ${last.side === "buy" ? "buying" : "selling"} at ${last.price.toFixed(2)}`;
+  document.getElementById("tape").innerHTML = qs.slice().reverse().map(x =>
+    `<span>${x.side === "buy" ? "BID" : "ASK"} <b>${x.price.toFixed(2)}</b> ${x.who} · ${x.platform} · ${day(x.t)}</span>`).join("");
+  document.getElementById("upd").textContent = "Updated " + new Date(data.updated || Date.now()).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/Los_Angeles" }) + " PT";
+}
+
+async function load() {
+  try {
+    const h = { Accept: "application/vnd.github.raw+json" };
+    if (TOKEN) h.Authorization = "Bearer " + TOKEN;
+    const r = await fetch(FEED + (FEED.includes("raw.githubusercontent") ? "?t=" + Date.now() : ""), { cache: "no-cache", headers: FEED.includes("api.github.com") ? h : {} });
+    if (r.ok) { data = await r.json(); draw(); }
+  } catch (e) {}
+}
+load(); setInterval(load, 60000);
+if (q.get("demo")) setInterval(() => {
+  if (!data) return; const l = data.quotes[data.quotes.length - 1];
+  data.quotes.push({ t: new Date(new Date(l.t).getTime() + 3600e3 * 6).toISOString(), price: Math.max(.1, Math.min(.95, l.price + (Math.random() - .6) * .08)), side: Math.random() < .5 ? "buy" : "sell", who: "@demo", platform: "X" });
+  draw();
+}, 3000);
+</script>
+</body>
+</html>
