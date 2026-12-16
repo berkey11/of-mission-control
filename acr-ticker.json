@@ -1,0 +1,62 @@
+{
+ "symbol": "$ACR",
+ "unit": "USD per $1 of ACR balance",
+ "quotes": [
+  {
+   "t": "2026-12-08T02:02:00-08:00",
+   "price": 0.83,
+   "side": "sell",
+   "who": "sellers (per @GambleGachaAcq)",
+   "platform": "X",
+   "url": "https://x.com/GambleGachaAcq/status/2130241614740177001",
+   "text": "Players trying to sell their balances for 83 cents on the dollar"
+  },
+  {
+   "t": "2026-12-08T15:25:00-08:00",
+   "price": 0.9,
+   "side": "buy",
+   "who": "@bparispoker",
+   "platform": "X",
+   "url": "https://x.com/bparispoker/status/2130443605584294018",
+   "text": "Buying ACR balances at .9 for Venmo"
+  },
+  {
+   "t": "2026-12-09T19:04:00-08:00",
+   "price": 0.67,
+   "side": "buy",
+   "who": "@recentpoker",
+   "platform": "X",
+   "url": "https://x.com/recentpoker/status/2130861118771916980",
+   "text": "Buying acr at .67"
+  },
+  {
+   "t": "2026-12-10T09:27:00-08:00",
+   "price": 0.8,
+   "side": "sell",
+   "who": "sellers (per @thepokerlobby)",
+   "platform": "X",
+   "url": "https://x.com/thepokerlobby/status/2131078277687283954",
+   "text": "poker players are selling ACR $ for 80 cents on the dollar"
+  },
+  {
+   "t": "2026-12-13T19:02:00-08:00",
+   "price": 0.65,
+   "side": "buy",
+   "who": "@recentpoker",
+   "platform": "X",
+   "url": "https://x.com/recentpoker/status/2132310114409574429",
+   "text": "Buying ACR at .65- no limit"
+  },
+  {
+   "t": "2026-12-15T16:29:00-08:00",
+   "price": 0.4,
+   "side": "buy",
+   "who": "@PennyPitVictim",
+   "platform": "X",
+   "url": "https://x.com/PennyPitVictim/status/2132996590667243985",
+   "text": "Buying ACR for .40 on the $"
+  }
+ ],
+ "dropped": [],
+ "updated": "2026-12-16T00:16:05-08:00"
+}
