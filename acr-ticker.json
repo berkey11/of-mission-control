@@ -66,15 +66,6 @@
    "side": "sell"
   },
   {
-   "platform": "2+2",
-   "url": "https://forumserver.twoplustwo.com/28/discussion-poker-sites/person-person-transfers-first-post-quot-must-read-quot-posting-rules-receive-points-1529/index99999.html",
-   "t": "2026-12-11T07:37:00-08:00",
-   "who": "Mike Haven",
-   "text": "12-11-2026\n, 07:37 AM\n#169512\nMike Haven\nModerotor of Moderots\nJoin Date: Sep 2002\nPosts: 15,216\nQuote:\nOriginally Posted by 10887\nHave : 10K ACR (louisjean108) , want Crypto/Luxon\n\nSelling at 0.75, hit me up in my dm if interested\nAs this isn't your ACR account, you must state w",
-   "price": 0.75,
-   "side": "sell"
-  },
-  {
    "t": "2026-12-13T19:02:00-08:00",
    "price": 0.65,
    "side": "buy",
@@ -82,24 +73,6 @@
    "platform": "X",
    "url": "https://x.com/recentpoker/status/2132310114409574429",
    "text": "Buying ACR at .65- no limit"
-  },
-  {
-   "platform": "X",
-   "url": "https://x.com/tundraoa/status/2132739505602129985",
-   "t": "2026-12-15T07:28:17.176Z",
-   "who": "@tundraoa",
-   "text": "GradienteNoLimit @tundraoa Dec 14 Replying to @bparispoker Hey check dms. You still looking to buy acr? Or could you let me know a trust worthy person. I have a buddy who is looking to offload 5k for 0.80cents. Could you help him? He already got scammed by someone 😬 1 1 2",
-   "price": 0.8,
-   "side": "sell"
-  },
-  {
-   "platform": "X",
-   "url": "https://x.com/gradienten2v40/status/2132739505602129985",
-   "t": "2026-12-15T07:28:17.176Z",
-   "who": "@gradienten2v40",
-   "text": "GradienteNoLimit @gradienten2v40 Dec 14 Replying to @bparispoker Hey check dms. You still looking to buy acr? Or could you let me know a trust worthy person. I have a buddy who is looking to offload 5k for 0.80cents. Could you help him? He already got scammed by someone 😬 1 1 2",
-   "price": 0.8,
-   "side": "sell"
   },
   {
    "platform": "2+2",
@@ -129,6 +102,19 @@
    "side": "sell"
   }
  ],
- "dropped": [],
- "updated": "2026-12-16T22:59:31-08:00"
+ "dropped": [
+  "https://x.com/tundraoa/status/2132739505602129985",
+  "https://x.com/gradienten2v40/status/2132739505602129985"
+ ],
+ "updated": "2026-12-16T23:09:48-08:00",
+ "cleanup": [
+  {
+   "at": "2026-12-16T23:20",
+   "removed": [
+    "duplicate Mike Haven 12-11 .75",
+    "@tundraoa: 'check dms' reply, not an offer",
+    "@gradienten2v40: 'check dms' reply, not an offer"
+   ]
+  }
+ ]
 }
