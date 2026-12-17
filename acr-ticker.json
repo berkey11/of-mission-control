@@ -23,6 +23,16 @@
    "qty": 300
   },
   {
+   "platform": "2+2",
+   "url": "https://forumserver.twoplustwo.com/28/discussion-poker-sites/person-person-transfers-first-post-quot-must-read-quot-posting-rules-receive-points-1529/index99999.html",
+   "t": "2026-12-03T19:44:00-08:00",
+   "who": "Brad22",
+   "text": "12-03-2026\n, 07:44 PM\n#169508\nBrad22\nveteran\nCompleted a trade with Aguskb\nHe sent $300 ACR (milkeyshakey) to me (CJones36), and I sent Zelle.\n\nPerfect transaction.\nLike\nQuote",
+   "price": 1.0,
+   "side": "fill",
+   "qty": 300
+  },
+  {
    "t": "2026-12-08T02:02:00-08:00",
    "price": 0.83,
    "side": "sell",
@@ -142,11 +152,31 @@
   {
    "platform": "2+2",
    "url": "https://forumserver.twoplustwo.com/28/discussion-poker-sites/person-person-transfers-first-post-quot-must-read-quot-posting-rules-receive-points-1529/index99999.html",
+   "t": "2026-12-11T02:31:00-08:00",
+   "who": "Jay LoKko",
+   "text": "12-08-2026\n, 10:42 PM\n#169510\nJay LoKko\ncenturion\nHave: $550 ACR (lokkko) want: Bitcoin, Usdt or other crypto.\n\n...\n\nSelling all my ACR balance ($1083) at .80c, accepting usdt, DM if interested\nLast edited by Mike Haven; 12-11-2026 at 02:31 AM. Reason: 2 posts merged\nLike\nQuote",
+   "price": 0.8,
+   "side": "sell",
+   "qty": 1083
+  },
+  {
+   "platform": "2+2",
+   "url": "https://forumserver.twoplustwo.com/28/discussion-poker-sites/person-person-transfers-first-post-quot-must-read-quot-posting-rules-receive-points-1529/index99999.html",
    "t": "2026-12-11T06:52:00-08:00",
    "who": "10887",
    "text": "12-11-2026\n, 06:52 AM\n#169511\n10887\ncenturion\nJoin Date: May 2018\nPosts: 161\nHave : 10K ACR (louisjean108) , want Crypto/Luxon\n\nSelling at 0.75, hit me up in my dm if interested\nLike\nQuote",
    "price": 0.75,
    "side": "sell"
+  },
+  {
+   "platform": "2+2",
+   "url": "https://forumserver.twoplustwo.com/28/discussion-poker-sites/person-person-transfers-first-post-quot-must-read-quot-posting-rules-receive-points-1529/index99999.html",
+   "t": "2026-12-11T06:52:00-08:00",
+   "who": "10887",
+   "text": "12-11-2026\n, 06:52 AM\n#169511\n10887\ncenturion\nHave : 10K ACR (louisjean108) , want Crypto/Luxon\n\nSelling at 0.75, hit me up in my dm if interested\nLike\nQuote",
+   "price": 0.75,
+   "side": "sell",
+   "qty": 10000
   },
   {
    "platform": "2+2",
@@ -208,7 +238,7 @@
   "https://x.com/tundraoa/status/2132739505602129985",
   "https://x.com/gradienten2v40/status/2132739505602129985"
  ],
- "updated": "2026-12-17T00:09:17-08:00",
+ "updated": "2026-12-17T00:20:57-08:00",
  "cleanup": [
   {
    "at": "2026-12-16T23:20",
