@@ -252,13 +252,31 @@
    "text": "Jefff With3Fs @JefffWith3FFF 39s Selling $2400 of ACR money at .80 cents #ACR",
    "price": 0.8,
    "side": "sell"
+  },
+  {
+   "platform": "X",
+   "url": "https://x.com/cluckn4kicks/status/2134859355019436507",
+   "t": "2026-12-21T03:51:48.000Z",
+   "who": "@cluckn4kicks",
+   "text": "Ryan Koss @cluckn4kicks · 11m Replying to @OnlyFriends_Pod @berkey11 and @ACR_POKER This post will be the reason even more people sell ACR at a discount. I’ve been seeing people pay 62-72 cents as of today.",
+   "price": 0.67,
+   "side": "buy"
+  },
+  {
+   "platform": "X",
+   "url": "https://x.com/cluckn4kicks/status/2134859355019436507",
+   "t": "2026-12-21T03:51:48.000Z",
+   "who": "@cluckn4kicks",
+   "text": "Ryan Koss @cluckn4kicks · 11m Replying to @OnlyFriends_Pod @berkey11 and @ACR_POKER This post will be the reason even more people sell ACR at a discount. I’ve been seeing people pay 62-72 cents as of today.",
+   "price": 0.67,
+   "side": "buy"
   }
  ],
  "dropped": [
   "https://x.com/tundraoa/status/2132739505602129985",
   "https://x.com/gradienten2v40/status/2132739505602129985"
  ],
- "updated": "2026-12-20T19:53:29-08:00",
+ "updated": "2026-12-20T20:05:33-08:00",
  "cleanup": [
   {
    "at": "2026-12-16T23:20",
