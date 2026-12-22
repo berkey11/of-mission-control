@@ -270,13 +270,22 @@
    "text": "Ryan Koss @cluckn4kicks · 11m Replying to @OnlyFriends_Pod @berkey11 and @ACR_POKER This post will be the reason even more people sell ACR at a discount. I’ve been seeing people pay 62-72 cents as of today.",
    "price": 0.67,
    "side": "buy"
+  },
+  {
+   "platform": "X",
+   "url": "https://x.com/CareyF90/status/2135521618944229439",
+   "t": "2026-12-22T23:43:24.000Z",
+   "who": "@CareyF90",
+   "text": "C. Felter @CareyF90 · 1m Replying to @FlippinTrips Im day 4 waiting on withdraw... selling ACR at .70",
+   "price": 0.7,
+   "side": "sell"
   }
  ],
  "dropped": [
   "https://x.com/tundraoa/status/2132739505602129985",
   "https://x.com/gradienten2v40/status/2132739505602129985"
  ],
- "updated": "2026-12-22T15:35:09-08:00",
+ "updated": "2026-12-22T15:46:49-08:00",
  "cleanup": [
   {
    "at": "2026-12-16T23:20",
