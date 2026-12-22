@@ -279,13 +279,25 @@
    "text": "C. Felter @CareyF90 · 1m Replying to @FlippinTrips Im day 4 waiting on withdraw... selling ACR at .70",
    "price": 0.7,
    "side": "sell"
+  },
+  {
+   "t": "2026-12-22T15:51:44-08:00",
+   "price": 0.7,
+   "side": "fill",
+   "loose": true,
+   "who": "@FlippinTrips ↔ @careyf90",
+   "platform": "X",
+   "url": "https://x.com/CareyF90/status/2135521618944229439#dm-flippintrips",
+   "offer": "https://x.com/CareyF90/status/2135521618944229439",
+   "offer_side": "sell",
+   "text": "Flippintrips @FlippinTrips · 6m Looking for it to be a lot lower. As stated in DMs multiple times as well, I don’t send first. I have my community references in previous posts."
   }
  ],
  "dropped": [
   "https://x.com/tundraoa/status/2132739505602129985",
   "https://x.com/gradienten2v40/status/2132739505602129985"
  ],
- "updated": "2026-12-22T15:46:49-08:00",
+ "updated": "2026-12-22T15:58:23-08:00",
  "cleanup": [
   {
    "at": "2026-12-16T23:20",
