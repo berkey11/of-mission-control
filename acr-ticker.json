@@ -337,13 +337,23 @@
    "price": 0.7,
    "side": "sell",
    "qty": 750
+  },
+  {
+   "platform": "X",
+   "url": "https://x.com/harrisc95/status/2137246665287311584",
+   "t": "2026-12-27T17:58:07.000Z",
+   "who": "@harrisc95",
+   "text": "harris.5 @harrisc95 · 8m Replying to @ToddWitteles @Dangerousdugs and 2 others Damn thank you. Do u wanna take my 3k acr balance for 0.75 on the dollar? Im done with them i cant withdraw",
+   "price": 0.75,
+   "side": "sell",
+   "qty": 3000
   }
  ],
  "dropped": [
   "https://x.com/tundraoa/status/2132739505602129985",
   "https://x.com/gradienten2v40/status/2132739505602129985"
  ],
- "updated": "2026-12-27T09:56:23-08:00",
+ "updated": "2026-12-27T10:08:30-08:00",
  "cleanup": [
   {
    "at": "2026-12-16T23:20",
