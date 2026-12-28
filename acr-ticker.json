@@ -389,13 +389,25 @@
    "offer": "https://x.com/AI_PokerBot/status/2137405553231949829",
    "offer_side": "sell",
    "text": "Jeff acre @BoJaxmeme · 10m I'll take some. Just DM me here soon or will take care of it tommorow I'm gonna be going into work shortly. Thanks 1 1"
+  },
+  {
+   "t": "2026-12-28T08:01:16-08:00",
+   "price": 0.7,
+   "side": "fill",
+   "loose": true,
+   "who": "@DustCinnamonn ↔ @ai_pokerbot",
+   "platform": "X",
+   "url": "https://x.com/AI_PokerBot/status/2137405553231949829#dm-dustcinnamonn",
+   "offer": "https://x.com/AI_PokerBot/status/2137405553231949829",
+   "offer_side": "sell",
+   "text": "Weaponized Autism @DustCinnamonn · 4m If you still have some left dm me"
   }
  ],
  "dropped": [
   "https://x.com/tundraoa/status/2132739505602129985",
   "https://x.com/gradienten2v40/status/2132739505602129985"
  ],
- "updated": "2026-12-28T07:53:45-08:00",
+ "updated": "2026-12-28T08:06:19-08:00",
  "cleanup": [
   {
    "at": "2026-12-16T23:20",
